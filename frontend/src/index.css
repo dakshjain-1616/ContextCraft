@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .block-card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4 transition-all duration-200;
+  }
+  
+  .block-card:hover {
+    @apply shadow-md border-gray-300;
+  }
+  
+  .block-card.dragging {
+    @apply shadow-xl border-primary-400 rotate-1;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-600 text-white px-4 py-2 rounded-md hover:bg-primary-700 
+           transition-colors font-medium text-sm disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-gray-700 border border-gray-300 px-4 py-2 rounded-md 
+           hover:bg-gray-50 transition-colors font-medium text-sm;
+  }
+  
+  .panel {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200;
+  }
+  
+  .token-bar {
+    @apply h-2 rounded-full transition-all duration-300;
+  }
+  
+  .token-bar-low {
+    @apply bg-green-500;
+  }
+  
+  .token-bar-medium {
+    @apply bg-yellow-500;
+  }
+  
+  .token-bar-high {
+    @apply bg-red-500;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded hover:bg-gray-400;
+}
+
+/* CodeMirror customizations */
+.cm-editor {
+  @apply rounded-md border border-gray-200;
+}
+
+.cm-editor.cm-focused {
+  @apply border-primary-400 ring-2 ring-primary-100;
+}
+
+/* Drag and drop styles */
+.dragging-over {
+  @apply bg-primary-50 border-primary-300;
+}
+
+.drop-indicator {
+  @apply h-1 bg-primary-500 rounded-full my-1;
+}

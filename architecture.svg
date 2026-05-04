@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none" font-family="system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="900" height="520" rx="12" fill="url(#bg)"/>
+  <text x="450" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#f8fafc">ContextCraft — System Architecture</text>
+
+  <!-- Canvas / Frontend -->
+  <rect x="30" y="65" width="280" height="200" rx="8" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="170" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#93c5fd">React Canvas (Frontend)</text>
+  <rect x="45" y="105" width="250" height="26" rx="4" fill="url(#blue)" opacity="0.85"/>
+  <text x="170" y="123" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">Canvas.jsx — Drag &amp; Drop Container</text>
+  <rect x="45" y="138" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="105" y="154" text-anchor="middle" font-size="10" fill="#dbeafe">Block.jsx Cards</text>
+  <rect x="175" y="138" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="235" y="154" text-anchor="middle" font-size="10" fill="#dbeafe">BlockEditor (CM)</text>
+  <rect x="45" y="168" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="105" y="184" text-anchor="middle" font-size="10" fill="#dbeafe">TokenBudgetBar</text>
+  <rect x="175" y="168" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="235" y="184" text-anchor="middle" font-size="10" fill="#dbeafe">CompressionPanel</text>
+  <rect x="45" y="198" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="105" y="214" text-anchor="middle" font-size="10" fill="#dbeafe">TestPanel</text>
+  <rect x="175" y="198" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="235" y="214" text-anchor="middle" font-size="10" fill="#dbeafe">CoverageReport</text>
+  <rect x="45" y="228" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="105" y="244" text-anchor="middle" font-size="10" fill="#dbeafe">VersionHistory</text>
+  <rect x="175" y="228" width="120" height="24" rx="4" fill="#3b82f6" opacity="0.5"/>
+  <text x="235" y="244" text-anchor="middle" font-size="10" fill="#dbeafe">BlockLibrary</text>
+
+  <!-- Hooks -->
+  <rect x="30" y="285" width="280" height="50" rx="8" fill="#1e3a5f" stroke="#6366f1" stroke-width="1" stroke-dasharray="4 2"/>
+  <text x="170" y="303" text-anchor="middle" font-size="10" font-weight="600" fill="#a5b4fc">Custom Hooks</text>
+  <text x="170" y="320" text-anchor="middle" font-size="9" fill="#93c5fd">useTokenCount · useCanvas · useCompression · useLLMTest</text>
+
+  <!-- Backend -->
+  <rect x="340" y="65" width="260" height="200" rx="8" fill="#1a3a2a" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="470" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#6ee7b7">FastAPI Backend</text>
+  <rect x="355" y="105" width="230" height="26" rx="4" fill="url(#green)" opacity="0.85"/>
+  <text x="470" y="123" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">main.py — Routes + Streaming</text>
+  <rect x="355" y="138" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="410" y="154" text-anchor="middle" font-size="10" fill="#d1fae5">tokenizer.py</text>
+  <rect x="475" y="138" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="530" y="154" text-anchor="middle" font-size="10" fill="#d1fae5">compress.py</text>
+  <rect x="355" y="168" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="410" y="184" text-anchor="middle" font-size="10" fill="#d1fae5">tester.py</text>
+  <rect x="475" y="168" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="530" y="184" text-anchor="middle" font-size="10" fill="#d1fae5">coverage.py</text>
+  <rect x="355" y="198" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="410" y="214" text-anchor="middle" font-size="10" fill="#d1fae5">versions.py</text>
+  <rect x="475" y="198" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="530" y="214" text-anchor="middle" font-size="10" fill="#d1fae5">export.py</text>
+  <rect x="355" y="228" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="410" y="244" text-anchor="middle" font-size="10" fill="#d1fae5">pricing.py</text>
+  <rect x="475" y="228" width="110" height="24" rx="4" fill="#10b981" opacity="0.5"/>
+  <text x="530" y="244" text-anchor="middle" font-size="10" fill="#d1fae5">library.py</text>
+
+  <!-- Models -->
+  <rect x="630" y="65" width="240" height="110" rx="8" fill="#2a1a3a" stroke="#a855f7" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="750" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#d8b4fe">Pydantic Models</text>
+  <rect x="645" y="105" width="210" height="24" rx="4" fill="#a855f7" opacity="0.5"/>
+  <text x="750" y="121" text-anchor="middle" font-size="10" fill="#f3e8ff">Block (id, type, content)</text>
+  <rect x="645" y="135" width="210" height="24" rx="4" fill="#a855f7" opacity="0.5"/>
+  <text x="750" y="151" text-anchor="middle" font-size="10" fill="#f3e8ff">Canvas (blocks, version)</text>
+  <rect x="645" y="165" width="210" height="14" rx="4" fill="#a855f7" opacity="0.25"/>
+  <text x="750" y="176" text-anchor="middle" font-size="9" fill="#d8b4fe">Requests / Responses</text>
+
+  <!-- External -->
+  <rect x="630" y="195" width="240" height="70" rx="8" fill="#2a1a3a" stroke="#ec4899" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="750" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#fbcfe8">External Services</text>
+  <rect x="645" y="230" width="100" height="24" rx="4" fill="#ec4899" opacity="0.4"/>
+  <text x="695" y="246" text-anchor="middle" font-size="9" fill="#fbcfe8">Ollama :11434</text>
+  <rect x="755" y="230" width="100" height="24" rx="4" fill="#ec4899" opacity="0.4"/>
+  <text x="805" y="246" text-anchor="middle" font-size="9" fill="#fbcfe8">OpenRouter API</text>
+
+  <!-- Arrows -->
+  <line x1="310" y1="165" x2="340" y2="165" stroke="#3b82f6" stroke-width="2"/>
+  <polygon points="340,160 350,165 340,170" fill="#3b82f6"/>
+  <line x1="600" y1="165" x2="630" y2="130" stroke="#10b981" stroke-width="2"/>
+  <polygon points="630,125 638,134 624,134" fill="#10b981"/>
+  <line x1="600" y1="195" x2="630" y2="210" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <polygon points="630,205 638,214 624,214" fill="#10b981" opacity="0.5"/>
+
+  <!-- Data Flow -->
+  <rect x="30" y="355" width="840" height="45" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" stroke-dasharray="4 2"/>
+  <text x="450" y="373" text-anchor="middle" font-size="11" font-weight="700" fill="#94a3b8">Context Engineering Flow</text>
+  <rect x="50" y="380" width="120" height="14" rx="3" fill="#3b82f6" opacity="0.3"/>
+  <text x="110" y="391" text-anchor="middle" font-size="8" fill="#93c5fd">① Drag Blocks</text>
+  <rect x="190" y="380" width="120" height="14" rx="3" fill="#10b981" opacity="0.3"/>
+  <text x="250" y="391" text-anchor="middle" font-size="8" fill="#6ee7b7">② Token Count</text>
+  <rect x="330" y="380" width="120" height="14" rx="3" fill="#f59e0b" opacity="0.3"/>
+  <text x="390" y="391" text-anchor="middle" font-size="8" fill="#fde68a">③ Compress</text>
+  <rect x="470" y="380" width="120" height="14" rx="3" fill="#a855f7" opacity="0.3"/>
+  <text x="530" y="391" text-anchor="middle" font-size="8" fill="#d8b4fe">④ Test LLM</text>
+  <rect x="610" y="380" width="120" height="14" rx="3" fill="#ec4899" opacity="0.3"/>
+  <text x="670" y="391" text-anchor="middle" font-size="8" fill="#fbcfe8">⑤ Coverage</text>
+  <rect x="750" y="380" width="100" height="14" rx="3" fill="#06b6d4" opacity="0.3"/>
+  <text x="800" y="391" text-anchor="middle" font-size="8" fill="#67e8f9">⑥ Export</text>
+
+  <!-- SQLite -->
+  <rect x="30" y="420" width="400" height="70" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="230" y="443" text-anchor="middle" font-size="13" font-weight="700" fill="#67e8f9">SQLite Database</text>
+  <text x="230" y="462" text-anchor="middle" font-size="10" fill="#cffafe">canvas_versions · block_library · contextcraft.db</text>
+  <text x="230" y="478" text-anchor="middle" font-size="9" fill="#94a3b8">Version history, saved blocks, metadata</text>
+
+  <!-- CLI -->
+  <rect x="460" y="420" width="200" height="70" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="560" y="443" text-anchor="middle" font-size="13" font-weight="700" fill="#6ee7b7">CLI (Click)</text>
+  <text x="560" y="462" text-anchor="middle" font-size="10" fill="#d1fae5">serve · new · import</text>
+  <text x="560" y="478" text-anchor="middle" font-size="9" fill="#94a3b8">port config, canvas init</text>
+
+  <!-- Frontend build -->
+  <rect x="690" y="420" width="180" height="70" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="780" y="443" text-anchor="middle" font-size="13" font-weight="700" fill="#fde68a">Vite Build</text>
+  <text x="780" y="462" text-anchor="middle" font-size="10" fill="#fef3c7">dist/ → Static Files</text>
+  <text x="780" y="478" text-anchor="middle" font-size="9" fill="#94a3b8">Served by FastAPI</text>
+
+  <!-- Connect bottom -->
+  <line x1="230" y1="420" x2="170" y2="335" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.5"/>
+  <line x1="560" y1="420" x2="470" y2="265" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.5"/>
+  <line x1="780" y1="420" x2="750" y2="265" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.5"/>
+</svg>
