@@ -1,14 +1,18 @@
 # ContextCraft
 
 > Made Autonomously Using **NEO** — Your Autonomous AI Engineering Agent
-> [https://heyneo.com](https://heyneo.com)
+> [https://heyneo.so](https://heyneo.so)
 
 [![Install for VS Code](https://img.shields.io/badge/NEO-VS%20Code%20Extension-blue?logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=NeoResearchInc.heyneo)
 [![Install for Cursor](https://img.shields.io/badge/NEO-Cursor%20Extension-purple?logo=cursor&logoColor=white)](https://marketplace.cursorapi.com/items/?itemName=NeoResearchInc.heyneo)
 
 A canvas-based interactive workbench for assembling, compressing, testing, and versioning LLM context windows.
 
-![ContextCraft Screenshot](https://via.placeholder.com/800x400?text=ContextCraft+Screenshot)
+## Why We Built This
+
+Context windows are the new bottleneck of LLM engineering. Prompts are stitched together from system messages, retrieved chunks, examples, and conversation history — and a single change anywhere can blow the token budget or silently degrade output quality. Most teams iterate on prompts in plain text files or notebooks, with no way to see what is taking up space, no way to compress without losing meaning, and no way to compare a previous version of a context window against a new one.
+
+ContextCraft was built so context engineering can be **visual, measurable, and reversible**: lay every block out on a canvas, watch the token budget in real time, compress with semantic-coverage feedback, test the result against a real model, and version every state so you can roll back the moment quality drops.
 
 ## Features
 
@@ -34,8 +38,8 @@ A canvas-based interactive workbench for assembling, compressing, testing, and v
 
 ```bash
 # Clone the repository
-git clone https://github.com/contextcraft/contextcraft.git
-cd contextcraft
+git clone https://github.com/dakshjain-1616/ContextCraft.git
+cd ContextCraft
 
 # Install Python dependencies
 pip install -e ".[dev]"
@@ -280,9 +284,9 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Support
 
-- 📖 [Documentation](https://github.com/contextcraft/contextcraft/wiki)
-- 🐛 [Issue Tracker](https://github.com/contextcraft/contextcraft/issues)
-- 💬 [Discussions](https://github.com/contextcraft/contextcraft/discussions)
+- 🐛 [Issue Tracker](https://github.com/dakshjain-1616/ContextCraft/issues)
+- 💬 [Discussions](https://github.com/dakshjain-1616/ContextCraft/discussions)
+- 🌐 [Neo](https://heyneo.so)
 
 ---
 
