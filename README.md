@@ -1,7 +1,7 @@
 # ContextCraft
 
 > Made Autonomously Using **NEO** — Your Autonomous AI Engineering Agent
-> [https://heyneo.so](https://heyneo.so)
+> [https://heyneo.com](https://heyneo.com)
 
 [![Install for VS Code](https://img.shields.io/badge/NEO-VS%20Code%20Extension-blue?logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=NeoResearchInc.heyneo)
 [![Install for Cursor](https://img.shields.io/badge/NEO-Cursor%20Extension-purple?logo=cursor&logoColor=white)](https://marketplace.cursorapi.com/items/?itemName=NeoResearchInc.heyneo)
@@ -286,7 +286,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 - 🐛 [Issue Tracker](https://github.com/dakshjain-1616/ContextCraft/issues)
 - 💬 [Discussions](https://github.com/dakshjain-1616/ContextCraft/discussions)
-- 🌐 [Neo](https://heyneo.so)
+- 🌐 [Neo](https://heyneo.com)
 
 ---
 
